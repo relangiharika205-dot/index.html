@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Relangi Vijaya Durga Devi</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f7fa;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    nav {
+      position: sticky;
+      top: 0;
+      background: #1e3c72;
+      padding: 15px 0;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      list-style: none;
+    }
+
+    nav a {
+      color: #ffd700;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    /* Container */
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #4e73df, #1e3c72);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero-content {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .profile-pic {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 5px solid white;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.05);
+    }
+
+    h1 {
+      font-size: 2.3rem;
+    }
+
+    h3 {
+      font-weight: 400;
+      margin: 5px 0;
+    }
+
+    .hero a {
+      color: #ffd700;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero a:hover {
+      text-decoration: underline;
+    }
+
+    /* Cards */
+    .card {
+      background: #fff;
+      margin: 20px 0;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+    }
+
+    .card h2 {
+      color: #4e73df;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+    }
+
+    .card ul {
+      list-style: disc inside;
+      margin-top: 10px;
+    }
+
+    .card li {
+      margin-bottom: 6px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1e3c72;
+      color: white;
+      margin-top: 30px;
+    }
+
+    footer a {
+      color: #ffd700;
+      text-decoration: none;
+      margin: 0 10px;
+      transition: color 0.3s ease;
+    }
+
+    footer a:hover {
+      color: #fff;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero-content {
+        flex-direction: column;
+      }
+
+      .profile-pic {
+        margin-bottom: 15px;
+      }
+
+      h1 {
+        font-size: 1.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#internship">Internship</a></li>
+      <li><a href="#hobbies">Hobbies</a></li>
+      <li><a href="#personal">Personal</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container hero-content">
+      <img src="profile.jpg" alt="Profile Photo" class="profile-pic">
+      <div>
+        <h1>Relangi Vijaya Durga Devi</h1>
+        <h3>Software Engineer</h3>
+        <p>
+          <a href="mailto:harika292005@gmail.com">harika292005@gmail.com</a> | 
+          <a href="tel:+919014581278">+91 9014581278</a>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- About -->
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>Enthusiastic software engineer with a strong foundation in programming and web development. Eager to join a dynamic organization to apply problem-solving skills and technical knowledge in delivering high quality software solutions.</p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="card">
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><strong>Languages & Technologies:</strong> Python, Java</li>
+        <li><strong>Web Technologies:</strong> HTML, CSS</li>
+        <li><strong>Team Collaboration:</strong> Excel in interdisciplinary team environments</li>
+        <li><strong>Quick Adaptability:</strong> Rapidly embrace new technologies and methodologies</li>
+      </ul>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="card">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>BSc Computers</strong>, Aditya Degree College – 8.12 CGPA</li>
+        <li><strong>Intermediate (MPC)</strong>, Sri Chaitanya Junior College – 60.8%</li>
+        <li><strong>SSC</strong>, Z P P High School – 8.7 GPA</li>
+      </ul>
+    </section>
+
+    <!-- Internship -->
+    <section id="internship" class="card">
+      <h2>Internship</h2>
+      <p><strong>Adhoc Aditya Tech Fusion Hackathon</strong></p>
+      <ul>
+        <li>Developed and presented live projects using HTML and CSS</li>
+        <li>Applied responsive design and modern web practices</li>
+        <li>Collaborated on innovative solutions for real-world challenges</li>
+      </ul>
+    </section>
+
+    <!-- Hobbies -->
+    <section id="hobbies" class="card">
+      <h2>Hobbies</h2>
+      <p>Listening to music</p>
+    </section>
+
+    <!-- Personal -->
+    <section id="personal" class="card">
+      <h2>Personal Details</h2>
+      <ul>
+        <li><strong>Name:</strong> Vijaya Durga Devi Relangi</li>
+        <li><strong>Date of Birth:</strong> 09-06-2005</li>
+        <li><strong>Gender:</strong> Female</li>
+        <li><strong>Mother’s Name:</strong> Relangi Veera Venkata Satya</li>
+        <li><strong>Father’s Name:</strong> Relangi Eswar Rao</li>
+        <li><strong>Languages Known:</strong> English, Telugu</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:harika292005@gmail.com">harika292005@gmail.com</a></p>
+      <p>Phone: <a href="tel:+919014581278">+91 9014581278</a></p>
+      <p>
+        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a> | 
+        <a href="https://github.com" target="_blank">GitHub</a>
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Relangi Vijaya Durga Devi | Portfolio</p>
+    <p>
+      <a href="mailto:harika292005@gmail.com">Email</a> | 
+      <a href="https://www.linkedin.com" target="_blank">LinkedIn</a> | 
+      <a href="https://github.com" target="_blank">GitHub</a>
+    </p>
+  </footer>
+</body>
+</html>
